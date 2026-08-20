@@ -19,5 +19,13 @@ Docs: https://rcs-knowledge-hub.atlassian.net/wiki/spaces/KB/pages/5474270/Unime
 
 Mediaflux main project path: /projects/proj-6600_phelps_data-1128.4.1369
 
+Mediaflux transfer process:
+
+  - From working folder: sftp -P 21 -o User=student:phelps mediaflux.researchsoftware.unimelb.edu.au
+  - Enter mediaflux password
+  - cd Volumes/proj-6600_phelps_data-1128.4.1369/destination_folder
+  - Upload to mf: put (-r) /path/to/file(folder)
+  - Download from mf: get (-r) /path/in/mediaflux/file(folder) /path/to/dest
+
 ## DATA
 
